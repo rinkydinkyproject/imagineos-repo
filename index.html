@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ImagineOS Official RPM Repository</title>
+  <style>
+    body { background: #161128; color: #e6e1f5; font-family: system-ui, sans-serif; max-width: 780px; margin: 48px auto; padding: 0 20px; line-height: 1.6; }
+    h1 { color: #c084fc; }
+    a { color: #a855f7; }
+    pre { background: #1e1e2e; border: 1px solid #43376e; border-radius: 8px; padding: 14px; overflow-x: auto; color: #f3ecff; }
+    code { color: #d8b4fe; }
+  </style>
+</head>
+<body>
+  <h1>ImagineOS Official RPM Repository</h1>
+  <p>GPG-signed <code>rpm-md</code> repository providing ImagineOS system packages (<code>imagineos-updater</code>, <code>imagineos-boot-optimizer</code>, <code>imagineos-repos</code>, <code>imagineos-tools</code>, and <code>imagineos-branding-themes</code>) for openSUSE Slowroll.</p>
+  <h2>Add Manually (Existing ImagineOS 0.9 Installs)</h2>
+  <pre>sudo rpm --import https://rinkydinkyproject.github.io/imagineos-repo/IMAGINEOS-GPG-KEY.asc
+sudo zypper ar -p 75 -f https://rinkydinkyproject.github.io/imagineos-repo/ imagineos
+sudo zypper --gpg-auto-import-keys ref imagineos</pre>
+  <p><strong>GPG Public Key:</strong> <a href="IMAGINEOS-GPG-KEY.asc">IMAGINEOS-GPG-KEY.asc</a> | <strong>Metadata:</strong> <a href="repodata/repomd.xml">repodata/repomd.xml</a></p>
+</body>
+</html>
